@@ -1,0 +1,783 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Ironwood Psychology | Dr. Joshua Harrison, Psy.D., ABPP</title>
+
+    <meta
+      name="description"
+      content="Ironwood Psychology, led by Dr. Joshua Harrison, offers evidence-based therapy and mental health support in Cincinnati. Specializing in anxiety, trauma, and behavioral health."
+    />
+    <meta
+      name="keywords"
+      content="psychologist Cincinnati, therapy Cincinnati, northern kentucky, Batesville, behavioral health, anxiety treatment, trauma therapy, Ironwood Psychology, Dr. Joshua Harrison"
+    />
+
+    <meta property="og:title" content="Ironwood Psychology | Dr. Joshua Harrison, Psy.D., ABPP" />
+    <meta
+      property="og:description"
+      content="Professional therapy and psychological services with Dr. Joshua Harrison, Psy.D., ABPP. Serving Cincinnati and Northern Kentucky."
+    />
+    <meta property="og:image" content="https://ironwoodpsychology.com/images/ironwood-logo-thumbnail.png" />
+    <meta property="og:url" content="https://ironwoodpsychology.com" />
+    <meta property="og:type" content="website" />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Ironwood Psychology" />
+    <meta
+      name="twitter:description"
+      content="Therapy and psychological services by Dr. Joshua Harrison, Psy.D., ABPP"
+    />
+    <meta name="twitter:image" content="https://ironwoodpsychology.com/images/ironwood-logo-thumbnail.png" />
+
+    <!-- Favicons -->
+    <link rel="icon" type="image/x-icon" href="/favicon.ico">
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <style>
+      html {
+        scroll-padding-top: 70px;
+      }
+      
+      body {
+        font-family: 'Inter', sans-serif;
+      }
+      
+      /* =========================
+         Ironwood Visual Reset
+         Works WITH your current HTML
+         ========================= */
+      
+      /* Base */
+      body {
+        background: #fff !important;              /* overrides bg-gray-100 */
+        color: #2D2D2D;
+        margin: 0;
+        -webkit-font-smoothing: antialiased;
+        text-rendering: optimizeLegibility;
+      }
+
+      /* Container alignment consistency */
+      .max-w-6xl {
+        max-width: 1040px !important;
+      }
+
+      /* =========================
+         Header
+         ========================= */
+      .site-header {
+        position: sticky;
+        top: 0;
+        z-index: 50;
+        background: rgba(255,255,255,.92) !important;
+        backdrop-filter: blur(10px);
+        -webkit-backdrop-filter: blur(10px);
+        box-shadow: none !important;             /* kills shadow-sm */
+      }
+
+      /* Reduce nav vertical bulk */
+      .site-header .py-4 {
+        padding-top: 14px !important;
+        padding-bottom: 14px !important;
+      }
+
+      /* Logo: stop oversized logo causing "top heaviness" */
+      .site-logo {
+        height: 96px !important;
+        width: auto !important;
+        display: block;
+      }
+
+      /* Nav links: remove "blue link" look, make consistent */
+      .site-header a {
+        color: #3D4F44;
+        text-decoration: none;
+      }
+
+      .site-header a:hover {
+        color: #2D2D2D;
+        text-decoration: underline;
+        text-underline-offset: 6px;
+        text-decoration-thickness: 2px;
+      }
+
+      /* If Home is hard-coded blue, neutralize it */
+      .site-header .text-blue-600 {
+        color: #1b2433 !important;
+      }
+
+      /* =========================
+         HERO (Your "You carry a lot…" section)
+         ========================= */
+      .hero {
+        border-bottom: 1px solid #e7ebf0;
+      }
+
+      /* Kill Tailwind py-20 bloat just for hero */
+      .hero.py-20 {
+        padding-top: 56px !important;
+        padding-bottom: 44px !important;
+      }
+
+      /* Hero headline sizing/spacing */
+      .hero h2 {
+        font-size: clamp(44px, 4.8vw, 64px) !important;
+        line-height: 1.06 !important;
+        letter-spacing: -0.02em;
+        margin-bottom: 14px !important;
+        color: #FFFFFF !important;
+        text-shadow: 0 2px 4px rgba(0,0,0,0.3);
+      }
+
+      /* Hero subhead */
+      .hero p {
+        max-width: 760px;
+        margin-left: auto;
+        margin-right: auto;
+        color: #FFFFFF !important;
+        text-shadow: 0 1px 2px rgba(0,0,0,0.3);
+      }
+
+      /* Make CTA look premium (remove blue box vibe) */
+      .hero .border-blue-200 {
+        border-color: #e7ebf0 !important;
+      }
+
+      .hero .bg-white.rounded-lg.shadow-sm {
+        box-shadow: 0 12px 28px rgba(11,18,32,.10) !important;
+        border-radius: 14px !important;
+      }
+
+      .hero .text-blue-700,
+      .hero a.text-blue-600 {
+        color: #0b1220 !important;
+      }
+
+      .hero a {
+        font-weight: 700;
+      }
+
+      /* =========================
+         Section spacing system
+         Replace py-20 everywhere with a tighter rhythm
+         ========================= */
+      .section.py-20 {
+        padding-top: 64px !important;
+        padding-bottom: 64px !important;
+      }
+
+      /* Headings consistency */
+      .section h2 {
+        font-size: clamp(28px, 3vw, 40px) !important;
+        line-height: 1.15 !important;
+        letter-spacing: -0.015em;
+        color: #3D4F44 !important;
+      }
+
+      /* Card styling: stop rainbow "alert" colors for premium */
+      .bg-red-50, .bg-orange-50, .bg-yellow-50, .bg-blue-50 {
+        background: #f6f8fb !important;
+      }
+
+      .border-red-400, .border-orange-400, .border-yellow-400, .border-blue-500 {
+        border-color: #d7dde7 !important;
+      }
+
+      .text-red-700, .text-orange-700, .text-yellow-700, .text-blue-700 {
+        color: #0b1220 !important;
+      }
+
+      /* =========================
+         Mobile tweaks
+         ========================= */
+      @media (max-width: 768px) {
+        .hero.py-20 {
+          padding-top: 44px !important;
+          padding-bottom: 36px !important;
+        }
+
+        .hero h2 {
+          font-size: 40px !important;
+        }
+
+        .site-logo {
+          height: 88px !important;
+        }
+      }
+
+      /* Ironwood Hero — Exact CSS Values */
+      :root {
+        --max: 1120px;
+        --pad-x: 24px;
+        --ink: #2D2D2D;         /* body text */
+        --heading: #3D4F44;     /* section headings */
+        --muted: #5b6472;       /* microcopy */
+        --line: #e6e9ee;        /* subtle divider */
+        --btn: #6B8072;         /* CTA bg */
+        --btnText: #ffffff;
+        --nav: #3D4F44;         /* navigation links */
+        --bg-light: #FAF9F7;    /* light section background */
+        --bg-alt: #F0EFEB;      /* alternate section background */
+      }
+
+      .container {
+        max-width: var(--max);
+        margin: 0 auto;
+        padding-left: var(--pad-x);
+        padding-right: var(--pad-x);
+      }
+
+      /* Header / Nav */
+      .site-header {
+        background: #ffffff;
+        border-bottom: 1px solid var(--line);
+      }
+
+      .site-header .container {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        height: 72px;                 /* was 88 */
+      }
+
+      .brand {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+      }
+
+      .brand img {
+        height: 96px;                 /* increased by another 30% from 74px */
+        width: auto;
+        display: block;
+      }
+
+      .nav {
+        display: flex;
+        align-items: center;
+        gap: 56px;                    /* increased from 40px for more spacing */
+      }
+
+      .nav a {
+        font-size: 16px;
+        font-weight: 600;             /* slightly heavier */
+        color: #3D4F44;               /* dark forest green */
+        text-decoration: none;
+        letter-spacing: 0.1px;
+      }
+
+      .nav a:hover,
+      .nav a:focus-visible {
+        text-decoration: underline;
+        text-underline-offset: 6px;
+        text-decoration-thickness: 2px;
+      }
+
+      /* Hero background */
+      .hero {
+        background: url('images/Path.jpg') center/cover no-repeat, #ffffff;
+        min-height: auto !important;
+        height: auto !important;
+        position: relative;
+      }
+
+      /* Add overlay for text readability */
+      .hero::before {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        background: rgba(0, 0, 0, 0.45);
+        z-index: 1;
+      }
+
+      .hero .container {
+        position: relative;
+        z-index: 2;
+      }
+
+      /* Hero spacing */
+      .hero .container {
+        text-align: center;
+        padding-top: 160px !important;     /* increased from 140px */
+        padding-bottom: 240px !important;  /* increased from 200px to make hero bigger */
+      }
+
+      /* Headline */
+      .hero h1 {
+        margin: 0 auto 16px !important;   /* was 20px */
+        max-width: 760px;             /* was 820px */
+        font-size: 64px;              /* was 72px */
+        line-height: 1.06;            /* slightly tighter */
+        font-weight: 600;
+        color: #FFFFFF;
+        letter-spacing: -0.02em;
+        text-shadow: 0 2px 4px rgba(0,0,0,0.3);
+        font-family: Georgia, serif;
+      }
+
+      /* Responsive headline scaling */
+      @media (max-width: 1024px) {
+        .hero h1 { 
+          font-size: 60px; 
+          max-width: 720px; 
+        }
+      }
+
+      @media (max-width: 768px) {
+        .site-header .container { 
+          height: 76px; 
+        }
+        .brand img { 
+          height: 88px; 
+        }
+        .nav { 
+          gap: 32px; 
+        }
+        .hero .container { 
+          padding-top: 72px; 
+          padding-bottom: 84px; 
+        }
+        .hero h1 { 
+          font-size: 44px; 
+          line-height: 1.10; 
+          max-width: 560px; 
+          margin-bottom: 22px; 
+        }
+      }
+
+      @media (max-width: 480px) {
+        .nav { 
+          gap: 16px; 
+        }
+        .nav a { 
+          font-size: 15px; 
+        }
+        .hero h1 { 
+          font-size: 38px; 
+          max-width: 340px; 
+        }
+      }
+
+      /* CTA button */
+      .hero .cta {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        background: #5A6E61;
+        color: #FFFFFF;
+        border: 0;
+        padding: 16px 32px;           /* was 18px 34px */
+        border-radius: 9px;           /* was 10px */
+        font-size: 18px;
+        font-weight: 700;
+        text-decoration: none;
+        box-shadow: 0 8px 18px rgba(0, 0, 0, 0.25);
+      }
+
+      /* Space around CTA */
+      .hero .cta-wrap {
+        margin-top: 0 !important;
+        margin-bottom: 10px !important;   /* was 14px */
+      }
+
+      .hero .cta {
+        margin-top: 0 !important;
+      }
+
+      .hero .cta:hover,
+      .hero .cta:focus-visible {
+        transform: translateY(-1px);
+        box-shadow: 0 14px 30px rgba(0, 0, 0, 0.35);
+        background: #4A5D52;
+      }
+
+      /* CTA microcopy */
+      .hero .cta-note {
+        margin: 6px auto 0 !important;    /* margin-top: 6px */
+        max-width: 680px;             /* was 720px */
+        font-size: 15px;              /* was 16px */
+        line-height: 1.5;
+        color: #FFFFFF !important;          /* white for better readability */
+        padding-top: 4px;
+        text-shadow: 0 1px 2px rgba(0,0,0,0.3);
+      }
+
+      /* Reduce gap before next section */
+      .section-work-best-with {
+        padding-top: 48px !important;
+      }
+
+      /* Optional: only if the top still feels too airy on desktop */
+      @media (min-width: 1200px) {
+        .hero .container { 
+          padding-top: 52px; 
+          padding-bottom: 68px; 
+        }
+      }
+
+      /* Hide mobile menu by default */
+      .mobile-menu {
+        display: none;
+      }
+
+      @media (max-width: 768px) {
+        .nav {
+          display: none;
+        }
+        .mobile-menu-button {
+          display: block;
+        }
+      }
+
+      @media (min-width: 769px) {
+        .mobile-menu-button {
+          display: none;
+        }
+      }
+    </style>
+  </head>
+
+  <body class="bg-gray-100 text-gray-900">
+
+    <!-- Navigation -->
+    <header class="site-header">
+      <div class="container">
+        <a href="/" class="brand">
+          <img src="images/ironwood-logo-with-text-side.png" alt="Ironwood Psychology Logo">
+        </a>
+
+        <nav class="nav">
+          <a href="/">Home</a>
+          <a href="#about">About</a>
+          <a href="#services">Services</a>
+          <a href="#pricing">Pricing</a>
+          <a href="#contact">Contact</a>
+        </nav>
+
+        <!-- Mobile menu button -->
+        <button class="mobile-menu-button p-2 rounded-md text-gray-600 hover:text-gray-800" onclick="toggleMobileMenu()">
+          <svg class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+        </button>
+
+        <!-- Mobile menu -->
+        <div id="mobile-menu" class="mobile-menu absolute top-full left-0 right-0 bg-white border-b border-gray-200 px-6 py-4">
+          <div class="flex flex-col space-y-3">
+            <a href="/" class="text-gray-700 text-sm font-semibold">Home</a>
+            <a href="#about" class="text-gray-600 text-sm font-medium hover:text-gray-800 transition-colors">About</a>
+            <a href="#services" class="text-gray-600 text-sm font-medium hover:text-gray-800 transition-colors">Services</a>
+            <a href="#pricing" class="text-gray-600 text-sm font-medium hover:text-gray-800 transition-colors">Pricing</a>
+            <a href="#contact" class="text-gray-600 text-sm font-medium hover:text-gray-800 transition-colors">Contact</a>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container">
+        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+        <h1>You carry a lot.<br>You don't have to carry it alone.</h1>
+        
+        <div class="cta-wrap">
+          <a href="https://ironwoodpsychology.clientsecure.me" target="_blank" class="cta">Schedule a Brief Consultation</a>
+        </div>
+        
+        <p class="cta-note">A short, no-pressure conversation to see if working together feels like the right fit.</p>
+        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+      </div>
+    </section>
+
+    <!-- Who I Work With Section -->
+    <section class="section-work-best-with" style="background-color: #FAF9F7; padding-top: 128px; padding-bottom: 60px;">
+      <div class="max-w-6xl mx-auto px-6">
+        <div class="flex items-center gap-12">
+          <!-- Text Column (50% width) -->
+          <div class="flex-1">
+            <h2 class="mb-8 text-left" style="color: #3D4F44; font-family: Georgia, serif; font-weight: 600; line-height: 1.2; font-size: 36px;">
+              You've been strong for a long time. It's starting to cost you.
+            </h2>
+            
+            <div class="space-y-6 text-lg leading-relaxed" style="color: #2D2D2D;">
+              <p>
+                You're good at what you do. You hold a lot together—at work, at home, for other people. You're the one others lean on.
+              </p>
+              
+              <p>
+                But somewhere along the way, the weight started adding up.
+              </p>
+              
+              <p>
+                Maybe you're a physician, a business owner, a leader, a parent holding it all together—someone who's used to being the steady one. And now you're feeling the weight of it.
+              </p>
+              
+              <p>
+                The tension that won't let go. The thoughts that won't quiet. The sense that you're running on empty but can't slow down.
+              </p>
+              
+              <p class="font-medium">
+                I work with people who are tired of white-knuckling through life and ready for something different.
+              </p>
+            </div>
+          </div>
+          
+          <!-- Image Column (50% width) -->
+          <div class="flex-1">
+            <div class="relative">
+              <img 
+                src="images/View atop rock.png" 
+                alt="Person sitting on rock overlooking forested valley" 
+                class="w-full object-cover shadow-lg"
+                style="border-radius: 10px; min-height: 400px; height: 400px;"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Problem Identification -->
+    <section style="background-color: #F0EFEB; padding-top: 60px; padding-bottom: 60px;">
+      <div class="max-w-6xl mx-auto px-6">
+        <h2 class="text-3xl md:text-4xl font-bold mb-12 text-center" style="color: #3D4F44; font-family: Georgia, serif;">
+          Are you feeling…
+        </h2>
+
+        <!-- Cards - Horizontal on desktop, stacked on mobile -->
+        <div class="max-w-5xl mx-auto mb-12">
+          <div class="flex flex-col md:flex-row gap-4 md:items-stretch">
+            <div class="flex-1 bg-red-50 rounded-lg border-l-4 border-red-400" style="padding: 24px;">
+              <h3 class="text-2xl font-bold text-red-700 mb-3">Stressed</h3>
+              <p class="text-lg text-gray-700">
+                Tense, restless, stuck in your head—even when things are "fine."
+              </p>
+            </div>
+
+            <div class="flex-1 bg-orange-50 rounded-lg border-l-4 border-orange-400" style="padding: 24px;">
+              <h3 class="text-2xl font-bold text-orange-700 mb-3">Overwhelmed</h3>
+              <p class="text-lg text-gray-700">
+                Pulled in too many directions, off-balance, unsure how to reset.
+              </p>
+            </div>
+
+            <div class="flex-1 bg-yellow-50 rounded-lg border-l-4 border-yellow-400" style="padding: 24px;">
+              <h3 class="text-2xl font-bold text-yellow-700 mb-3">Triggered</h3>
+              <p class="text-lg text-gray-700">
+                On edge, shut down, or caught in patterns that leave you distant.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Closing paragraph - regular body text -->
+        <div class="max-w-4xl mx-auto text-center">
+          <p class="text-xl leading-relaxed mb-6" style="color: #2D2D2D;">
+            You keep moving because life demands it. But it's getting harder to ignore the part of you that's tired, wired, or quietly not okay.
+          </p>
+          <p class="text-xl leading-relaxed" style="color: #2D2D2D;">
+            That part of you isn't weak. It's been working overtime.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" style="background-color: #FAF9F7; padding-top: 60px; padding-bottom: 60px;">
+      <div class="max-w-6xl mx-auto px-6">
+        <div class="flex items-center gap-12">
+          <!-- Image Column (45% width) -->
+          <div class="flex-1" style="flex: 0 0 45%;">
+            <div class="relative">
+              <img 
+                src="images/dr-josh-harrison-headshot.jpg" 
+                alt="Dr. Josh Harrison, Psy.D., ABPP" 
+                class="w-full object-cover shadow-lg"
+                style="border-radius: 12px; min-width: 350px; height: 400px;"
+              />
+            </div>
+          </div>
+          
+          <!-- Text Column (55% width) -->
+          <div class="flex-1" style="flex: 0 0 55%;">
+            <h1 class="text-3xl md:text-4xl font-bold mb-6 text-left" style="color: #3D4F44; font-family: Georgia, serif;">
+              I'm Josh.
+            </h1>
+            
+            <div class="space-y-6 text-lg leading-relaxed text-left" style="color: #2D2D2D;">
+              <p>
+                I'm a clinical psychologist, a husband, and a dad to six kids. I know what it means to be the steady one—and what it costs.
+              </p>
+              
+              <p>
+                I've spent my career in rooms where the stakes were high—combat veterans working through PTSD, police officers learning to manage crisis, people fighting their way out of addiction. I've led clinical teams, consulted in emergency departments, and sat with people in some of the hardest moments of their lives.
+              </p>
+              
+              <p>
+                Now I work with people who are tired of white-knuckling through life and are ready for something different.
+              </p>
+            </div>
+            
+            <!-- Credentials as single line -->
+            <p class="text-sm text-left mt-8" style="color: #5b6472;">
+              Dr. Josh Harrison, Psy.D., ABPP • Board-Certified Clinical Psychologist
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section style="background-color: #F0EFEB; padding-top: 60px; padding-bottom: 60px;">
+      <div class="max-w-6xl mx-auto px-6">
+        <h2 class="text-3xl md:text-4xl font-bold mb-6 text-center" style="color: #3D4F44; font-family: Georgia, serif;">
+          How I work
+        </h2>
+        
+        <div class="max-w-3xl mx-auto text-center">
+          <div class="space-y-6 text-lg leading-relaxed" style="color: #2D2D2D;">
+            <p>
+              Structured. Flexible. Built around what actually works.
+            </p>
+            
+            <p>
+              I draw from approaches with solid research behind them—but I don't follow a script. We figure out what's getting in your way, and I match the tools to what you actually need.
+            </p>
+            
+            <p>
+              Some of that is practical: changing the thought patterns and behaviors that keep you stuck. Some of it is deeper: learning to stay present under pressure, getting clear on what matters to you, building steadiness instead of just managing stress.
+            </p>
+            
+            <p>
+              I track progress along the way—not just "how do you feel?" but measurable change. You'll know if it's working.
+            </p>
+            
+            <p>
+              And the research is clear on this: the relationship matters as much as the method. You don't need someone who just applies techniques. You need someone who gets you.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="services" style="background-color: #FAF9F7; padding-top: 60px; padding-bottom: 40px;">
+      <div class="max-w-6xl mx-auto px-6">
+        <h2 class="text-3xl md:text-4xl font-bold mb-16 text-center" style="color: #3D4F44; font-family: Georgia, serif;">
+          Services offered
+        </h2>
+
+        <div class="max-w-4xl mx-auto">
+          <div class="flex flex-col md:flex-row gap-8 md:items-stretch">
+            <div class="flex-1 text-center bg-white rounded-lg shadow-sm border border-gray-100" style="padding: 32px;">
+              <h3 class="text-2xl font-semibold mb-6">Online Therapy</h3>
+              <p class="text-lg text-gray-600">Available in 43+ states — ask if yours is covered</p>
+            </div>
+
+            <div class="flex-1 text-center bg-white rounded-lg shadow-sm border border-gray-100" style="padding: 32px;">
+              <h3 class="text-2xl font-semibold mb-6">In-Person Therapy</h3>
+              <p class="text-lg text-gray-600">Serving Greater Cincinnati and Northern Kentucky</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="pricing" style="background-color: #F0EFEB; padding-top: 60px; padding-bottom: 60px;">
+      <div class="max-w-6xl mx-auto px-6">
+        <h2 class="text-3xl md:text-4xl font-bold mb-16 text-center" style="color: #3D4F44; font-family: Georgia, serif;">
+          Session fees
+        </h2>
+
+        <div class="text-center">
+          <p class="text-5xl font-bold mb-4" style="color: #2D2D2D;">$225</p>
+          <p class="text-lg mb-8" style="color: #6B6B6B;">45-minute session</p>
+          
+          <div class="max-w-2xl mx-auto">
+            <p class="text-lg leading-relaxed" style="color: #2D2D2D;">
+              I accept cash, credit cards, debit, and HSA/FSA.
+            </p>
+            <p class="text-lg leading-relaxed mt-4" style="color: #2D2D2D;">
+              I'm an out-of-network provider. I don't bill insurance directly, but I can provide a superbill for reimbursement.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Next Steps Section - Conversion Safety Net -->
+    <section style="background-color: #3D4F44; padding-top: 80px; padding-bottom: 80px;">
+      <div class="max-w-6xl mx-auto px-6">
+        <h2 class="text-3xl md:text-4xl font-bold mb-12 text-center" style="color: #FFFFFF; font-family: Georgia, serif;">
+          Next steps
+        </h2>
+        
+        <!-- Direct content without white card -->
+        <div class="max-w-4xl mx-auto">
+          <!-- Simplified paragraphs -->
+          <p class="text-lg leading-relaxed mb-6 text-center" style="color: #FFFFFF;">
+            The first step is just a conversation. We'll talk through what's been weighing on you and what you're looking for.
+          </p>
+          
+          <p class="text-lg leading-relaxed mb-8 text-center" style="color: #FFFFFF;">
+            If it's a fit, we'll start. If not, I'll point you in the right direction. No pressure. No obligation.
+          </p>
+          
+          <!-- CTA Immediately Following -->
+          <div class="text-center">
+            <a href="https://ironwoodpsychology.clientsecure.me" target="_blank" class="inline-block px-10 py-5 text-xl font-bold rounded-lg focus:outline-none focus:ring-4 focus:ring-offset-2 transition-colors shadow-xl" style="background-color: #FFFFFF; color: #3D4F44;" onmouseover="this.style.backgroundColor='#F0EFEB'" onmouseout="this.style.backgroundColor='#FFFFFF'">
+              Schedule a Brief Consultation
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" style="background-color: #FAF9F7; padding-top: 60px; padding-bottom: 60px;">
+      <div class="max-w-6xl mx-auto px-6 text-center">
+        <h2 class="text-3xl md:text-4xl font-bold mb-12" style="color: #3D4F44; font-family: Georgia, serif;">
+          Contact
+        </h2>
+        
+        <div class="mb-8">
+          <p class="text-xl mb-2" style="color: #2D2D2D;">
+            <a href="mailto:jharrison@ironwoodpsychology.com" style="color: #6B8072; text-decoration: none;" onmouseover="this.style.textDecoration='underline'" onmouseout="this.style.textDecoration='none'">
+              jharrison@ironwoodpsychology.com
+            </a>
+          </p>
+          <p class="text-xl" style="color: #2D2D2D;">
+            <a href="tel:8594122029" style="color: #6B8072; text-decoration: none;" onmouseover="this.style.textDecoration='underline'" onmouseout="this.style.textDecoration='none'">
+              (859) 412-2029
+            </a>
+          </p>
+        </div>
+        
+        <p class="text-sm" style="color: #6B6B6B;">
+          I welcome referrals from physicians and other professionals.
+        </p>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-12 border-t text-center text-sm" style="background-color: #3D4F44; color: #FAF9F7;">
+      <div class="max-w-6xl mx-auto px-6">
+        <p>© 2025 Ironwood Psychology. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <script>
+      function toggleMobileMenu() {
+        const menu = document.getElementById('mobile-menu');
+        men

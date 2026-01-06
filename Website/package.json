@@ -1,0 +1,51 @@
+{
+  "name": "ironwood-psychology-website",
+  "version": "1.0.0",
+  "description": "Professional psychology practice website for Dr. Josh Harrison",
+  "main": "src/index.html",
+  "scripts": {
+    "lint": "htmlhint src/**/*.html",
+    "spell-check": "cspell \"src/**/*.html\" \"*.md\"",
+    "validate": "npm run lint && npm run spell-check",
+    "serve": "http-server src -p 8080 -o",
+    "test": "npm run validate && npm run serve",
+    "test:live": "npm run validate && live-server src --port=8080 --open=/index.html",
+    "dev": "concurrently \"npm run build:css\" \"live-server src --port=8080 --open=/index.html\" --names \"CSS,Server\" --prefix-colors \"blue,green\"",
+    "build:css": "tailwindcss -i ./src/input.css -o ./src/styles.css --watch",
+    "build:css-prod": "tailwindcss -i ./src/input.css -o ./src/styles.css --minify",
+    "init:tailwind": "tailwindcss init -p"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/samueljmello/ironwoodpsychology.com.git"
+  },
+  "keywords": [
+    "psychology",
+    "therapy",
+    "mental-health",
+    "cincinnati",
+    "static-website",
+    "healthcare"
+  ],
+  "author": "Dr. Josh Harrison",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/samueljmello/ironwoodpsychology.com/issues"
+  },
+  "homepage": "https://ironwoodpsychology.com",
+  "devDependencies": {
+    "@tailwindcss/typography": "^0.5.10",
+    "autoprefixer": "^10.4.17",
+    "concurrently": "^9.2.0",
+    "cspell": "^8.3.2",
+    "htmlhint": "^1.1.4",
+    "http-server": "^14.1.1",
+    "live-server": "^1.2.2",
+    "postcss": "^8.4.33",
+    "tailwindcss": "^3.4.1"
+  },
+  "engines": {
+    "node": ">=18.0.0",
+    "npm": ">=8.0.0"
+  }
+}

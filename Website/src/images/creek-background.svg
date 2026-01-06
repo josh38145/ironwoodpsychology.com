@@ -1,0 +1,73 @@
+<svg width="1920" height="800" viewBox="0 0 1920 800" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <!-- Gradients for natural colors -->
+    <linearGradient id="skyGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#87CEEB;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#E0F6FF;stop-opacity:1" />
+    </linearGradient>
+    
+    <linearGradient id="waterGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#4A90E2;stop-opacity:0.8" />
+      <stop offset="50%" style="stop-color:#6BB6FF;stop-opacity:0.6" />
+      <stop offset="100%" style="stop-color:#87CEEB;stop-opacity:0.4" />
+    </linearGradient>
+    
+    <linearGradient id="forestGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#2D5016;stop-opacity:0.7" />
+      <stop offset="50%" style="stop-color:#4A7C59;stop-opacity:0.5" />
+      <stop offset="100%" style="stop-color:#6B8E23;stop-opacity:0.3" />
+    </linearGradient>
+    
+    <!-- Noise filter for texture -->
+    <filter id="noise">
+      <feTurbulence baseFrequency="0.9" numOctaves="4" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer>
+        <feFuncA type="discrete" tableValues="0 .5 0 .5 0 .5 0 .5"/>
+      </feComponentTransfer>
+      <feComposite in2="SourceGraphic" operator="multiply"/>
+    </filter>
+  </defs>
+  
+  <!-- Sky background -->
+  <rect width="1920" height="400" fill="url(#skyGradient)"/>
+  
+  <!-- Distant mountains -->
+  <path d="M0,300 Q480,250 960,280 T1920,260 L1920,400 L0,400 Z" fill="#8FBC8F" opacity="0.4"/>
+  <path d="M0,320 Q320,270 640,300 Q960,330 1280,290 Q1600,250 1920,280 L1920,400 L0,400 Z" fill="#9ACD32" opacity="0.3"/>
+  
+  <!-- Forest silhouettes -->
+  <path d="M0,350 Q240,320 480,340 Q720,360 960,330 Q1200,300 1440,350 Q1680,400 1920,370 L1920,500 L0,500 Z" fill="url(#forestGradient)"/>
+  
+  <!-- Creek bed and banks -->
+  <path d="M0,500 Q480,480 960,520 T1920,500 L1920,800 L0,800 Z" fill="#8B7355" opacity="0.6"/>
+  
+  <!-- Creek water - meandering path -->
+  <path d="M0,550 Q240,530 480,560 Q720,590 960,550 Q1200,510 1440,570 Q1680,630 1920,580 L1920,620 Q1680,670 1440,610 Q1200,550 960,590 Q720,630 480,600 Q240,570 0,590 Z" fill="url(#waterGradient)"/>
+  
+  <!-- Creek reflections and ripples -->
+  <ellipse cx="300" cy="575" rx="40" ry="8" fill="#87CEEB" opacity="0.3"/>
+  <ellipse cx="700" cy="585" rx="35" ry="6" fill="#87CEEB" opacity="0.3"/>
+  <ellipse cx="1100" cy="565" rx="45" ry="10" fill="#87CEEB" opacity="0.3"/>
+  <ellipse cx="1500" cy="590" rx="30" ry="7" fill="#87CEEB" opacity="0.3"/>
+  
+  <!-- Rocks in creek -->
+  <ellipse cx="400" cy="570" rx="15" ry="8" fill="#696969" opacity="0.5"/>
+  <ellipse cx="800" cy="580" rx="20" ry="12" fill="#708090" opacity="0.5"/>
+  <ellipse cx="1200" cy="560" rx="18" ry="10" fill="#696969" opacity="0.5"/>
+  
+  <!-- Vegetation along banks -->
+  <path d="M100,520 Q120,500 140,520 Q160,540 180,520 Q200,500 220,520" stroke="#228B22" stroke-width="3" fill="none" opacity="0.4"/>
+  <path d="M500,530 Q520,510 540,530 Q560,550 580,530 Q600,510 620,530" stroke="#32CD32" stroke-width="2" fill="none" opacity="0.4"/>
+  <path d="M900,525 Q920,505 940,525 Q960,545 980,525 Q1000,505 1020,525" stroke="#228B22" stroke-width="3" fill="none" opacity="0.4"/>
+  <path d="M1300,535 Q1320,515 1340,535 Q1360,555 1380,535 Q1400,515 1420,535" stroke="#32CD32" stroke-width="2" fill="none" opacity="0.4"/>
+  
+  <!-- Soft clouds -->
+  <ellipse cx="300" cy="150" rx="80" ry="30" fill="white" opacity="0.3"/>
+  <ellipse cx="320" cy="140" rx="60" ry="25" fill="white" opacity="0.3"/>
+  <ellipse cx="1200" cy="120" rx="100" ry="35" fill="white" opacity="0.3"/>
+  <ellipse cx="1230" cy="110" rx="70" ry="28" fill="white" opacity="0.3"/>
+  
+  <!-- Subtle texture overlay -->
+  <rect width="1920" height="800" fill="url(#noise)" opacity="0.02"/>
+</svg>
